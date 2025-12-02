@@ -1,0 +1,38 @@
+/* base.css - Organizado */
+
+/* 1. Reset/Estilos de Elemento Estrutural */
+img {
+    /* Regra para todas as imagens que recebem borda no seu projeto */
+    border-radius: 24px;
+}
+
+---
+
+/* 2. Classes e Seletores Compostos (Ordem Alfabética) */
+
+.desktop {
+    /* Display / Layout */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 0px;
+
+    /* Box Model */
+    overflow-y: auto;
+    position: relative;
+
+    /* Cores / Background */
+    background: var(--background-background-1, #ffffff);
+}
+
+.desktop,
+.desktop * {
+    /* Box Model */
+    box-sizing: border-box;
+    
+    /* Tipografia */
+    font-family: var(--header-header-3-font-family,
+            "RadioCanadaBig-Medium",
+            sans-serif);
+}

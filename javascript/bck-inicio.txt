@@ -1,0 +1,249 @@
+// async function createNavigationLinks() {
+
+//     const NAV_LINKS_PATH = 'json/footer-links.json';
+//     const navItemsContainers = document.querySelectorAll('.nav-items');
+//     if (navItemsContainers.length === 0) return;
+
+//     // 1. Limpa todos os containers
+//     navItemsContainers.forEach(container => container.innerHTML = '');
+
+//     try {
+//         const response = await fetch(NAV_LINKS_PATH);
+//         if (!response.ok) throw new Error(`Erro de rede: ${response.status}`);
+//         const data = await response.json();
+
+//         if (!Array.isArray(data)) return;
+
+//         const filteredItems = data.filter(item => item.status === 1);
+
+//         // --- Início da Otimização de Performance ---
+
+//         // Crie um Fragmento de Documento para armazenar os links
+//         const linkFragment = document.createDocumentFragment();
+
+//         // 2. Criação dos links fora do loop do container, uma única vez
+//         filteredItems.forEach(item => {
+//             const link = document.createElement('a');
+//             link.href = item.url || '/';
+
+//             if (item.class === 'get-started') {
+//                 link.className = 'text-link';
+
+//                 const textDiv = document.createElement('div');
+//                 textDiv.className = 'text';
+//                 textDiv.textContent = item.text;
+//                 link.appendChild(textDiv);
+
+//                 const arrowImg = document.createElement('img');
+//                 arrowImg.className = 'arrow';
+//                 arrowImg.src = 'svg/arrow0.svg';
+//                 link.appendChild(arrowImg);
+//             } else {
+//                 link.className = item.class ? item.class : '';
+//                 link.textContent = item.text;
+//             }
+
+//             linkFragment.appendChild(link); // Anexa ao fragmento (fora do DOM)
+//         });
+
+//         // 3. Clona e anexa o fragmento a CADA container
+//         navItemsContainers.forEach(container => {
+//             // true indica que o conteúdo (os links) também será clonado
+//             container.appendChild(linkFragment.cloneNode(true));
+//         });
+//         // --- Fim da Otimização de Performance ---
+
+//     } catch (error) {
+//         console.error("Não foi possível carregar os links de navegação:", error);
+//     }
+// }
+
+// // Função genérica que aceita a classe de animação como parâmetro
+// const createObserverCallback = (animationClass) => (entries, observer) => {
+//     entries.forEach(entry => {
+//         if (entry.isIntersecting) {
+//             entry.target.classList.add(animationClass);
+//             observer.unobserve(entry.target);
+//         }
+//     });
+// };
+
+// // 1. Cria as funções de callback específicas
+// const observerCallback1 = createObserverCallback('slide-in-bottom');
+// const observerCallback2 = createObserverCallback('slide-in-blurred-bottom');
+// const observerCallback3 = createObserverCallback('roll-in-bottom');
+
+// const observerOptions = {
+//     root: null,
+//     rootMargin: '0px',
+//     threshold: 0.2
+// };
+
+// // 2. Inicializa os observadores com as funções específicas
+// const observer1 = new IntersectionObserver(observerCallback1, observerOptions);
+// const observer2 = new IntersectionObserver(observerCallback2, observerOptions);
+// const observer3 = new IntersectionObserver(observerCallback3, observerOptions);
+
+// const elementsToAnimate = document.querySelectorAll('.fade-in');
+// const elementsToAnimateSize = document.querySelectorAll('.fade-in-size');
+// const elementsToAnimateRotate = document.querySelectorAll('.fade-in-rotation');
+
+// // 3. Aplica os observadores
+// elementsToAnimate.forEach(element => observer1.observe(element));
+// elementsToAnimateSize.forEach(element => observer2.observe(element));
+// elementsToAnimateRotate.forEach(element => observer3.observe(element));
+
+// document.addEventListener('DOMContentLoaded', createNavigationLinks);
+
+document.addEventListener('DOMContentLoaded', fetchAndPopulateCareers);
+
+async function fetchAndPopulateCareers() {
+    const careersList = document.querySelector('.careers-list');
+    const openRoleContainer = document.querySelector('.open-role-application');
+    const JSON_PATH = 'json/jobs-list.json';
+
+    if (!careersList && !openRoleContainer) return;
+    if (careersList) careersList.innerHTML = '';
+    if (openRoleContainer) openRoleContainer.innerHTML = '';
+
+    try {
+        const response = await fetch(JSON_PATH);
+        if (!response.ok) throw new Error(`Erro: ${response.status}`);
+        const data = await response.json();
+
+        // 1. Inserção da Lista de Vagas
+        if (careersList && Array.isArray(data.job_listings)) {
+            const fragment = document.createDocumentFragment();
+            data.job_listings.forEach(item => {
+                // Vagas regulares usam 'careers-item'
+                const itemDiv = createCareerItem(item, 'data-scientist', 'section-info-careers');
+                fragment.appendChild(itemDiv);
+            });
+            careersList.appendChild(fragment);
+        }
+
+        // 2. Inserção da Candidatura Aberta
+        if (openRoleContainer && Array.isArray(data.open_application)) {
+            const fragment = document.createDocumentFragment();
+            data.open_application.forEach(item => {
+                // Candidatura Aberta usa 'careers-item-jobs' e lógica de metadados diferente
+                const itemDiv = createCareerItem(item, 'open-application', 'section-careers', true);
+                fragment.appendChild(itemDiv);
+            });
+            openRoleContainer.appendChild(fragment);
+        }
+
+    } catch (error) {
+        console.error("❌ Falha ao carregar ou processar dados de vagas:", error);
+    }
+}
+
+// Função de Ajuda Reutilizável para criar um item de vaga/aplicação
+function createCareerItem(item, roleClass, descriptionClass, isOpenApplication = false) {
+    const itemDiv = document.createElement('div');
+    
+    // ⭐ CORREÇÃO AQUI: Usa 'careers-item-jobs' se for Candidatura Aberta, senão usa 'careers-item'
+    itemDiv.className = isOpenApplication ? 'careers-item-jobs' : 'careers-item';
+
+    // <div class="text">
+    const textDiv = document.createElement('div');
+    textDiv.className = 'text';
+
+    // <div class="role-details">
+    const roleDetailsDiv = document.createElement('div');
+    roleDetailsDiv.className = 'role-details';
+
+    // Cargo/Título (com classe dinâmica)
+    const roleTitleDiv = document.createElement('div');
+    roleTitleDiv.className = roleClass;
+    roleTitleDiv.textContent = item.role;
+    roleDetailsDiv.appendChild(roleTitleDiv);
+
+    // Metadados
+    if (isOpenApplication) {
+        // Formato: <div class="full-time-denver-co"> (para Candidatura Aberta)
+        const metaDiv = document.createElement('div');
+        metaDiv.className = 'full-time-denver-co';
+        metaDiv.textContent = item.meta_data;
+        roleDetailsDiv.appendChild(metaDiv);
+    } else {
+        // Formato: <div class="meta-data"> (para Vagas Regulares)
+        const metaDataDiv = document.createElement('div');
+        metaDataDiv.className = 'meta-data';
+
+        const typeDiv = document.createElement('div');
+        typeDiv.className = 'full-time';
+        typeDiv.textContent = item.type;
+        metaDataDiv.appendChild(typeDiv);
+
+        const separatorDiv = document.createElement('div');
+        separatorDiv.className = 'div';
+        separatorDiv.textContent = '·';
+        metaDataDiv.appendChild(separatorDiv);
+
+        const locationDiv = document.createElement('div');
+        locationDiv.className = 'denver-co';
+        locationDiv.textContent = item.location;
+        metaDataDiv.appendChild(locationDiv);
+
+        roleDetailsDiv.appendChild(metaDataDiv);
+    }
+
+    textDiv.appendChild(roleDetailsDiv);
+
+    // Descrição (com classe dinâmica)
+    const descriptionDiv = document.createElement('div');
+    descriptionDiv.className = descriptionClass;
+    descriptionDiv.textContent = item.description;
+    textDiv.appendChild(descriptionDiv);
+
+    itemDiv.appendChild(textDiv);
+
+    // Botão
+    const buttonSecondaryDiv = document.createElement('div');
+    buttonSecondaryDiv.className = 'button-secondary';
+
+    const buttonTextDiv = document.createElement('div');
+    buttonTextDiv.className = 'watch-case-study';
+    buttonTextDiv.textContent = item.button_text;
+    buttonSecondaryDiv.appendChild(buttonTextDiv);
+
+    itemDiv.appendChild(buttonSecondaryDiv);
+    return itemDiv;
+}
+
+document.addEventListener('DOMContentLoaded', fetchEmployeeList);
+async function fetchEmployeeList() {
+    const lC = document.querySelector('.employee-directory-list');
+    const jP = 'json/contact-list.json';
+    if (!lC) return;
+    lC.innerHTML = '';
+    try {
+        const r = await fetch(jP);
+        if (!r.ok) throw new Error(`Erro ao carregar o arquivo JSON: ${r.status}`);
+        const e = await r.json();
+        if (!Array.isArray(e)) return;
+        const f = document.createDocumentFragment();
+        e.forEach(i => {
+            const iD = document.createElement('div');
+            iD.className = 'employee-directory-item';
+            const nD = document.createElement('div');
+            nD.className = 'name';
+            nD.textContent = i.name;
+            iD.appendChild(nD);
+            const tD = document.createElement('div');
+            tD.className = 'title2';
+            tD.textContent = i.title;
+            iD.appendChild(tD);
+            const eD = document.createElement('div');
+            eD.className = 'email';
+            eD.textContent = i.email;
+            iD.appendChild(eD);
+            f.appendChild(iD);
+        });
+        lC.appendChild(f);
+    } catch (e) {
+        console.error("Erro ao processar a lista de contatos:", e);
+        lC.innerHTML = '<p>Erro ao carregar dados dos funcionários.</p>';
+    }
+}

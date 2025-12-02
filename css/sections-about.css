@@ -1,0 +1,659 @@
+/* sections/about.css - Organizado */
+
+/* ================================================= */
+/* === INTRO SECTION (MISSION) === */
+/* ================================================= */
+
+.section-climate-starts {
+    /* Tipografia */
+    color: var(--text-paragraph-1, #000000);
+    text-align: left;
+    font-family: var(--header-header-4-font-family,
+            "RadioCanadaBig-Medium",
+            sans-serif);
+    font-size: var(--header-header-4-font-size, 40px);
+    line-height: var(--header-header-4-line-height, 100%);
+    letter-spacing: var(--header-header-4-letter-spacing, -0.03em);
+    font-weight: var(--header-header-4-font-weight, 500);
+    align-self: stretch;
+
+    /* Posição */
+    position: relative;
+}
+
+.content {
+    /* Display / Layout */
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 16px;
+    flex: 1;
+
+    /* Posição */
+    position: relative;
+}
+
+.content2 {
+    /* Display / Layout */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 56px;
+    flex: 1;
+
+    /* Box Model */
+    padding: 0px 105px 0px 64px;
+
+    /* Posição */
+    position: relative;
+}
+
+.image {
+    /* Box Model */
+    flex: 1;
+    height: 800px;
+    overflow: hidden;
+    object-fit: cover;
+
+    /* Posição */
+    position: relative;
+}
+
+.intro-section {
+    /* Display / Layout */
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 0px;
+    align-self: stretch;
+
+    /* Box Model */
+    flex-shrink: 0;
+
+    /* Posição */
+    position: relative;
+}
+
+.our-mission {
+    /* Tipografia */
+    color: var(--text-paragraph-2, #6c6c6c);
+    text-align: left;
+    font-family: var(--paragraph-paragraph-2-font-family,
+            "SourceSerifPro-Regular",
+            sans-serif);
+    font-size: var(--paragraph-paragraph-2-font-size, 20px);
+    line-height: var(--paragraph-paragraph-2-line-height, 120%);
+    letter-spacing: var(--paragraph-paragraph-2-letter-spacing, -0.04em);
+    font-weight: var(--paragraph-paragraph-2-font-weight, 400);
+    align-self: stretch;
+
+    /* Posição */
+    position: relative;
+}
+
+.paragraph {
+    /* Display / Layout */
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 16px;
+
+    /* Box Model */
+    flex-shrink: 0;
+    width: 100%;
+    max-width: 500px;
+
+    /* Posição */
+    position: relative;
+}
+
+
+/* ================================================= */
+/* === VALUES SECTION === */
+/* ================================================= */
+
+.clarity-drives-action {
+    /* Tipografia */
+    color: var(--text-paragraph-1, #000000);
+    text-align: left;
+    font-family: "RadioCanadaBig-Medium", sans-serif;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: -0.02em;
+    font-weight: 500;
+    align-self: stretch;
+
+    /* Posição */
+    position: relative;
+}
+
+.container-1,
+.container-2,
+.container-3 {
+    /* Display / Layout */
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 24px;
+    flex: 1;
+
+    /* Box Model */
+    border-radius: 16px;
+    padding: 40px;
+    min-height: 246px;
+
+    /* Cores / Background */
+    background: var(--background-background-2, #f6f8fb);
+
+    /* Posição */
+    position: relative;
+}
+
+.content3 {
+    /* Display / Layout */
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 8px;
+    align-self: stretch;
+
+    /* Box Model */
+    flex-shrink: 0;
+
+    /* Posição */
+    position: relative;
+}
+
+.header {
+    /* Display / Layout */
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: flex-start;
+
+    /* Box Model */
+    flex-shrink: 0;
+    width: 100%;
+    max-width: 1500px;
+
+    /* Posição */
+    position: relative;
+}
+
+.icon,
+.icon2,
+.icon3 {
+    /* Box Model */
+    flex-shrink: 0;
+    width: 42px;
+    height: 42px;
+    overflow: visible;
+
+    /* Posição */
+    position: relative;
+}
+
+.our-values {
+    /* Tipografia */
+    color: var(--text-headline, #000000);
+    text-align: center;
+    font-family: var(--header-header-4-font-family,
+            "RadioCanadaBig-Medium",
+            sans-serif);
+    font-size: var(--header-header-4-font-size, 40px);
+    line-height: var(--header-header-4-line-height, 100%);
+    letter-spacing: var(--header-header-4-letter-spacing, -0.03em);
+    font-weight: var(--header-header-4-font-weight, 500);
+    align-self: stretch;
+
+    /* Posição */
+    position: relative;
+}
+
+.value-modules {
+    /* Display / Layout */
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 16px;
+
+    /* Box Model */
+    flex-shrink: 0;
+    width: 100%;
+    max-width: 1500px;
+
+    /* Posição */
+    position: relative;
+}
+
+.values-section {
+    /* Display / Layout */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 40px;
+    align-self: stretch;
+
+    /* Box Model */
+    flex-shrink: 0;
+    padding: 120px 20px 160px 20px;
+
+    /* Posição */
+    position: relative;
+}
+
+.we-believe-better-decisions-start-with-better-data-measured-visible-and-trusted {
+    /* Tipografia */
+    color: var(--text-paragraph-1, #000000);
+    text-align: left;
+    font-family: "SourceSerifPro-Regular", sans-serif;
+    font-size: 20px;
+    line-height: 120%;
+    letter-spacing: -0.04em;
+    font-weight: 400;
+    align-self: stretch;
+
+    /* Posição */
+    position: relative;
+}
+
+
+/* ================================================= */
+/* === FOUNDER'S STORY SECTION === */
+/* ================================================= */
+
+.content4 {
+    /* Display / Layout */
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 16px;
+    flex: 1;
+
+    /* Box Model */
+    max-width: 1500px;
+
+    /* Posição */
+    position: relative;
+}
+
+.eunji-park {
+    /* Tipografia */
+    color: var(--text-headline, #000000);
+    text-align: left;
+    font-family: var(--header-header-3-font-family,
+            "RadioCanadaBig-Medium",
+            sans-serif);
+    font-size: var(--header-header-3-font-size, 56px);
+    line-height: var(--header-header-3-line-height, 100%);
+    letter-spacing: var(--header-header-3-letter-spacing, -0.03em);
+    font-weight: var(--header-header-3-font-weight, 500);
+    align-self: stretch;
+
+    /* Posição */
+    position: relative;
+}
+
+.founder-s-story {
+    /* Tipografia */
+    color: var(--text-paragraph-2, #6c6c6c);
+    text-align: left;
+    font-family: var(--paragraph-paragraph-2-font-family,
+            "SourceSerifPro-Regular",
+            sans-serif);
+    font-size: var(--paragraph-paragraph-2-font-size, 20px);
+    line-height: var(--paragraph-paragraph-2-line-height, 120%);
+    letter-spacing: var(--paragraph-paragraph-2-letter-spacing, -0.04em);
+    font-weight: var(--paragraph-paragraph-2-font-weight, 400);
+    align-self: stretch;
+
+    /* Posição */
+    position: relative;
+}
+
+.founder-s-story-section {
+    /* Display / Layout */
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 16px;
+    align-self: stretch;
+
+    /* Box Model */
+    flex-shrink: 0;
+    padding: 0px 20px 120px 20px;
+
+    /* Posição */
+    position: relative;
+}
+
+.image2 {
+    /* Box Model */
+    flex: 1;
+    height: 700px;
+    overflow: hidden;
+    object-fit: cover;
+    aspect-ratio: 612/700;
+
+    /* Posição */
+    position: relative;
+}
+
+.info-about {
+    /* Tipografia */
+    color: var(--text-paragraph-1, #000000);
+    text-align: left;
+    font-family: var(--paragraph-paragraph-2-font-family,
+            "SourceSerifPro-Regular",
+            sans-serif);
+    font-size: var(--paragraph-paragraph-2-font-size, 20px);
+    line-height: var(--paragraph-paragraph-2-line-height, 120%);
+    letter-spacing: var(--paragraph-paragraph-2-letter-spacing, -0.04em);
+    font-weight: var(--paragraph-paragraph-2-font-weight, 400);
+    align-self: stretch;
+
+    /* Posição */
+    position: relative;
+}
+
+.quote {
+    /* Display / Layout */
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 56px;
+    flex: 1;
+
+    /* Box Model */
+    padding: 0px 105px 0px 105px;
+
+    /* Posição */
+    position: relative;
+}
+
+.sticker-container {
+    /* Display / Layout */
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 0px;
+
+    /* Box Model */
+    flex-shrink: 0;
+    width: 298px;
+    height: 147px;
+    overflow: visible;
+
+    /* Posição / Transformação */
+    position: absolute;
+    left: -48px;
+    top: -57.68px;
+    transform: translate(28px, -36.32px);
+}
+
+.title {
+    /* Display / Layout */
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 8px;
+    align-self: stretch;
+
+    /* Box Model */
+    flex-shrink: 0;
+
+    /* Posição */
+    position: relative;
+}
+
+
+/* ================================================= */
+/* === TEAM SECTION (DIRECTORY) === */
+/* ================================================= */
+
+.email {
+    /* Tipografia */
+    color: var(--text-paragraph-1, #000000);
+    text-align: right;
+    font-family: "SourceSerifPro-Regular", sans-serif;
+    font-size: 20px;
+    line-height: 115%;
+    letter-spacing: -0.04em;
+    font-weight: 400;
+    text-decoration: underline;
+
+    /* Box Model */
+    flex: 1;
+
+    /* Posição */
+    position: relative;
+}
+
+.employee-directory-item,
+.employee-directory-item2 {
+    /* Display / Layout */
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    align-self: stretch;
+
+    /* Box Model */
+    flex-shrink: 0;
+    height: 55px;
+    padding: 16px 0px 16px 0px;
+    border-style: solid;
+    border-color: var(--divider, #dbe0ec);
+    border-width: 1px 0px 1px 0px;
+    /* Base */
+
+    /* Posição */
+    position: relative;
+}
+
+.employee-directory-item2 {
+    /* Box Model (Sobrescreve a largura da borda base) */
+    border-width: 0px 0px 1px 0px;
+}
+
+.employee-directory-list {
+    /* Display / Layout */
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 0px;
+    align-self: stretch;
+
+    /* Box Model */
+    flex-shrink: 0;
+
+    /* Posição */
+    position: relative;
+}
+
+.header2 {
+    /* Tipografia */
+    color: var(--text-paragraph-1, #000000);
+    text-align: left;
+    font-family: var(--header-header-3-font-family,
+            "RadioCanadaBig-Medium",
+            sans-serif);
+    font-size: var(--header-header-3-font-size, 56px);
+    line-height: var(--header-header-3-line-height, 100%);
+    letter-spacing: var(--header-header-3-letter-spacing, -0.03em);
+    font-weight: var(--header-header-3-font-weight, 500);
+
+    /* Box Model */
+    width: 100%;
+    max-width: 1500px;
+
+    /* Posição */
+    position: relative;
+}
+
+.label-1,
+.label-2,
+.label-3 {
+    /* Tipografia */
+    color: var(--text-paragraph-1, #000000);
+    text-align: left;
+    font-family: var(--caption-font-family, "GeistMono-Regular", sans-serif);
+    font-size: var(--caption-font-size, 14px);
+    line-height: var(--caption-line-height, 100%);
+    font-weight: var(--caption-font-weight, 400);
+
+    /* Box Model */
+    flex: 1;
+
+    /* Posição */
+    position: relative;
+}
+
+.label-3 {
+    text-align: right;
+}
+
+.labels {
+    /* Display / Layout */
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    align-self: stretch;
+
+    /* Box Model */
+    flex-shrink: 0;
+
+    /* Posição */
+    position: relative;
+}
+
+.name {
+    /* Tipografia */
+    color: var(--text-paragraph-1, #000000);
+    text-align: left;
+    font-family: "RadioCanadaBig-Medium", sans-serif;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: -0.02em;
+    font-weight: 500;
+
+    /* Box Model */
+    flex: 1;
+
+    /* Posição */
+    position: relative;
+}
+
+.table {
+    /* Display / Layout */
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 10px;
+
+    /* Box Model */
+    flex-shrink: 0;
+    width: 100%;
+    max-width: 1500px;
+
+    /* Posição */
+    position: relative;
+}
+
+.team-section {
+    /* Display / Layout */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 64px;
+    align-self: stretch;
+
+    /* Box Model */
+    flex-shrink: 0;
+    padding: 120px 20px 120px 20px;
+
+    /* Cores / Background */
+    background: var(--background-background-2, #f6f8fb);
+
+    /* Posição */
+    position: relative;
+}
+
+.title2 {
+    /* Tipografia */
+    color: var(--text-paragraph-1, #000000);
+    text-align: left;
+    font-family: "SourceSerifPro-Regular", sans-serif;
+    font-size: 20px;
+    line-height: 115%;
+    letter-spacing: -0.04em;
+    font-weight: 400;
+
+    /* Box Model */
+    flex: 1;
+
+    /* Posição */
+    position: relative;
+}
+
+
+/* ================================================= */
+/* === CALL TO ACTION (CTA) === */
+/* ================================================= */
+
+.call-to-action {
+    /* Display / Layout */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 32px;
+    align-self: stretch;
+
+    /* Box Model */
+    flex-shrink: 0;
+    padding: 120px 20px 120px 20px;
+
+    /* Cores / Background */
+    background: var(--background-background-1, #ffffff);
+
+    /* Posição */
+    position: relative;
+}
+
+.ready-to-operationalize-your-sustainability-goals {
+    /* Tipografia */
+    color: var(--text-headline, #000000);
+    text-align: center;
+    font-family: var(--header-header-4-font-family,
+            "RadioCanadaBig-Medium",
+            sans-serif);
+    font-size: var(--header-header-4-font-size, 40px);
+    line-height: var(--header-header-4-line-height, 100%);
+    letter-spacing: var(--header-header-4-letter-spacing, -0.03em);
+    font-weight: var(--header-header-4-font-weight, 500);
+
+    /* Box Model */
+    width: 100%;
+    max-width: 1500px;
+
+    /* Posição */
+    position: relative;
+}

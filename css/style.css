@@ -1,0 +1,1444 @@
+/*
+ * =================================================
+ * === GLOBAL STYLES / RESET ===
+ * =================================================
+ */
+
+a,
+button,
+input,
+select,
+h1,
+h2,
+h3,
+h4,
+h5,
+* {
+  /* Box Model */
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  border: none;
+
+  /* Tipografia */
+  text-decoration: none;
+  -webkit-font-smoothing: antialiased;
+
+  /* Cores / Background */
+  background: none;
+}
+
+menu,
+ol,
+ul {
+  /* Tipografia */
+  list-style-type: none;
+
+  /* Box Model */
+  margin: 0;
+  padding: 0;
+}
+
+/*
+ * =================================================
+ * === DESKTOP CONTAINER ===
+ * =================================================
+ */
+
+.desktop,
+.desktop * {
+  /* Box Model */
+  box-sizing: border-box;
+}
+
+.desktop {
+  /* Display / Layout */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0px;
+
+  /* Posição */
+  position: relative;
+  overflow-y: auto;
+
+  /* Cores / Background */
+  background: var(--background-background-1, #ffffff);
+}
+
+/*
+ * =================================================
+ * === NAVIGATION ===
+ * =================================================
+ */
+
+.journal2,
+.product2 {
+  /* Tipografia */
+  color: var(--text-paragraph-1, #000000);
+  text-align: left;
+  font-family: var(--nav-link-font-family, "RadioCanadaBig-Medium", sans-serif);
+  font-size: var(--nav-link-font-size, 16px);
+  line-height: var(--nav-link-line-height, 120%);
+  font-weight: var(--nav-link-font-weight, 500);
+
+  /* Posição */
+  position: relative;
+}
+
+.logo {
+  /* Box Model */
+  align-self: stretch;
+  flex-shrink: 0;
+  width: 122px;
+  height: auto;
+  aspect-ratio: 122/20;
+  overflow: visible;
+
+  /* Posição */
+  position: relative;
+}
+
+.navigation {
+  /* Display / Layout */
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: space-between;
+
+  /* Box Model */
+  flex-shrink: 0;
+  height: 60px;
+  padding: 20px;
+
+  /* Posição */
+  position: fixed;
+  top: 0px;
+  left: 0px;
+  right: 0px;
+
+  /* Cores / Background / Visual */
+  background: rgba(255, 255, 255, 0);
+  backdrop-filter: blur(32px);
+}
+
+.nav-items {
+  /* Display / Layout */
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 20px;
+
+  /* Box Model */
+  flex-shrink: 0;
+
+  /* Posição */
+  position: relative;
+}
+
+/*
+ * =================================================
+ * === INTRO/HERO SECTION ===
+ * =================================================
+ */
+
+.bullet {
+  /* Box Model */
+  flex-shrink: 0;
+  width: 4px;
+  height: 4px;
+  aspect-ratio: 1;
+
+  /* Posição */
+  position: relative;
+
+  /* Cores / Background */
+  background: var(--text-button-text, #ffffff);
+}
+
+.built-for-business {
+  /* Tipografia */
+  color: var(--text-headline, #000000);
+  text-align: center;
+  font-family: var(--header-header-2-font-family,
+      "RadioCanadaBig-Regular",
+      sans-serif);
+  font-size: var(--header-header-2-font-size, 80px);
+  line-height: var(--header-header-2-line-height, 100%);
+  letter-spacing: var(--header-header-2-letter-spacing, -0.05em);
+  font-weight: var(--header-header-2-font-weight, 400);
+  align-self: stretch;
+
+  /* Posição */
+  position: relative;
+  margin: -8px 0 0 0;
+}
+
+.button-primary {
+  /* Display / Layout */
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  /* Box Model */
+  flex-shrink: 0;
+  padding: 16px;
+
+  /* Posição */
+  position: relative;
+
+  /* Cores / Background */
+  background: var(--background-background-5, #000000);
+}
+
+.button-row {
+  /* Display / Layout */
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 16px;
+
+  /* Box Model */
+  flex-shrink: 0;
+
+  /* Posição */
+  position: relative;
+}
+
+.gradient-background {
+  /* Box Model */
+  flex-shrink: 0;
+  height: 41.75%;
+
+  /* Posição */
+  position: absolute;
+  top: 0%;
+  bottom: 58.25%;
+  left: 0px;
+  right: 0px;
+
+  /* Cores / Background */
+  background: var(--background-background-3,
+      linear-gradient(180deg,
+        rgba(168, 211, 255, 1) 0%,
+        rgba(255, 244, 223, 1) 100%));
+}
+
+.header {
+  /* Display / Layout */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  align-self: stretch;
+
+  /* Box Model */
+  flex-shrink: 0;
+
+  /* Posição */
+  position: relative;
+}
+
+.header-text {
+  /* Display / Layout */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 16px;
+  align-self: stretch;
+
+  /* Box Model */
+  flex-shrink: 0;
+
+  /* Posição */
+  position: relative;
+}
+
+.hero-image {
+  /* Box Model */
+  flex-shrink: 0;
+  width: 960px;
+  height: 608px;
+  border-radius: 24px;
+  border-style: solid;
+  border-color: var(--background-background-5, #000000);
+  border-width: 2px;
+  object-fit: cover;
+  aspect-ratio: 960/608;
+
+  /* Posição */
+  position: relative;
+}
+
+.intro-content {
+  /* Display / Layout */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 32px;
+
+  /* Box Model */
+  flex-shrink: 0;
+  width: 100%;
+  max-width: 1030px;
+
+  /* Posição */
+  position: relative;
+}
+
+.intro-features-section {
+  /* Display / Layout */
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 0px;
+  align-self: stretch;
+
+  /* Box Model */
+  flex-shrink: 0;
+
+  /* Posição */
+  position: relative;
+}
+
+.intro-section {
+  /* Display / Layout */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 56px;
+  align-self: stretch;
+
+  /* Box Model */
+  flex-shrink: 0;
+  padding: 140px 20px 0px 20px;
+
+  /* Posição */
+  position: relative;
+}
+
+.request-a-demo {
+  /* Tipografia */
+  color: var(--text-button-text, #ffffff);
+  text-align: left;
+  font-family: var(--button-text-font-family, "GeistMono-Medium", sans-serif);
+  font-size: var(--button-text-font-size, 14px);
+  line-height: var(--button-text-line-height, 100%);
+  font-weight: var(--button-text-font-weight, 500);
+
+  /* Posição */
+  position: relative;
+}
+
+.sustainability-insights {
+  /* Tipografia */
+  color: var(--text-headline, #000000);
+  text-align: center;
+  font-family: var(--header-header-1-font-family,
+      "SourceSerifPro-Regular",
+      sans-serif);
+  font-size: var(--header-header-1-font-size, 80px);
+  line-height: var(--header-header-1-line-height, 100%);
+  letter-spacing: var(--header-header-1-letter-spacing, -0.04em);
+  font-weight: var(--header-header-1-font-weight, 400);
+  align-self: stretch;
+
+  /* Posição */
+  position: relative;
+}
+
+.track-impact-reduce-emissions-and-accelerate-progress-with-clarity-and-confidence {
+  /* Tipografia */
+  color: var(--text-paragraph-1, #000000);
+  text-align: center;
+  font-family: var(--paragraph-paragraph-2-font-family,
+      "SourceSerifPro-Regular",
+      sans-serif);
+  font-size: var(--paragraph-paragraph-2-font-size, 20px);
+  line-height: var(--paragraph-paragraph-2-line-height, 120%);
+  letter-spacing: var(--paragraph-paragraph-2-letter-spacing, -0.04em);
+  font-weight: var(--paragraph-paragraph-2-font-weight, 400);
+  align-self: stretch;
+
+  /* Posição */
+  position: relative;
+}
+
+/*
+ * =================================================
+ * === FEATURES SECTION ===
+ * =================================================
+ */
+
+._001,
+._002,
+._003,
+._004 {
+  /* Tipografia */
+  color: var(--text-paragraph-2, #6c6c6c);
+  text-align: right;
+  font-family: var(--caption-font-family, "GeistMono-Regular", sans-serif);
+  font-size: var(--caption-font-size, 14px);
+  line-height: var(--caption-line-height, 100%);
+  font-weight: var(--caption-font-weight, 400);
+
+  /* Posição */
+  position: relative;
+}
+
+.act,
+.model,
+.report,
+.track {
+  /* Tipografia */
+  color: var(--text-paragraph-1, #000000);
+  text-align: left;
+  font-family: var(--paragraph-paragraph-1-medium-font-family,
+      "RadioCanadaBig-Medium",
+      sans-serif);
+  font-size: var(--paragraph-paragraph-1-medium-font-size, 20px);
+  line-height: var(--paragraph-paragraph-1-medium-line-height, 100%);
+  letter-spacing: var(--paragraph-paragraph-1-medium-letter-spacing, -0.02em);
+  font-weight: var(--paragraph-paragraph-1-medium-font-weight, 500);
+
+  /* Box Model */
+  flex: 1;
+
+  /* Posição */
+  position: relative;
+}
+
+.content {
+  /* Display / Layout */
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 40px;
+
+  /* Box Model */
+  flex-shrink: 0;
+  width: 100%;
+  max-width: 1500px;
+
+  /* Posição */
+  position: relative;
+}
+
+.emissions-energy-and-waste-across-your-value-chain,
+.forecast-performance-and-goal-alignment,
+.generate-esg-disclosures-automate-frameworks,
+.surface-insights-and-operational-next-steps {
+  /* Tipografia */
+  color: var(--text-paragraph-1, #000000);
+  text-align: left;
+  font-family: var(--paragraph-paragraph-2-font-family,
+      "SourceSerifPro-Regular",
+      sans-serif);
+  font-size: var(--paragraph-paragraph-2-font-size, 20px);
+  line-height: var(--paragraph-paragraph-2-line-height, 120%);
+  letter-spacing: var(--paragraph-paragraph-2-letter-spacing, -0.04em);
+  font-weight: var(--paragraph-paragraph-2-font-weight, 400);
+  align-self: stretch;
+
+  /* Posição */
+  position: relative;
+}
+
+.everything-you-need-to-measure-model-and-act-on-sustainability {
+  /* Tipografia */
+  color: var(--text-headline, #000000);
+  text-align: center;
+  font-family: var(--header-header-4-font-family,
+      "RadioCanadaBig-Medium",
+      sans-serif);
+  font-size: var(--header-header-4-font-size, 40px);
+  line-height: var(--header-header-4-line-height, 100%);
+  letter-spacing: var(--header-header-4-letter-spacing, -0.03em);
+  font-weight: var(--header-header-4-font-weight, 500);
+
+  /* Box Model */
+  width: 100%;
+  max-width: 612px;
+
+  /* Posição */
+  position: relative;
+}
+
+.feature-list {
+  /* Display / Layout */
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 24px;
+  flex: 1;
+
+  /* Posição */
+  position: relative;
+}
+
+.features-section {
+  /* Display / Layout */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 40px;
+  align-self: stretch;
+
+  /* Box Model */
+  flex-shrink: 0;
+  padding: 120px 20px 120px 20px;
+
+  /* Posição */
+  position: relative;
+}
+
+.header2 {
+  /* Display / Layout */
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 16px;
+  align-self: stretch;
+
+  /* Box Model */
+  flex-shrink: 0;
+
+  /* Posição */
+  position: relative;
+}
+
+.image {
+  /* Box Model */
+  flex-shrink: 0;
+  width: 693px;
+  height: 502px;
+  overflow: hidden;
+  object-fit: cover;
+
+  /* Posição */
+  position: relative;
+}
+
+.item-list {
+  /* Display / Layout */
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 0px;
+  align-self: stretch;
+
+  /* Box Model */
+  flex-shrink: 0;
+
+  /* Posição */
+  position: relative;
+}
+
+.list-item-1,
+.list-item-2,
+.list-item-3,
+.list-item-4 {
+  /* Display / Layout */
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 16px;
+  align-self: stretch;
+
+  /* Box Model */
+  flex-shrink: 0;
+  padding: 24px 0px 24px 0px;
+  border-style: solid;
+  border-color: var(--divider, #dbe0ec);
+  border-width: 1px 0px 0px 0px;
+  /* Padrão */
+
+  /* Posição */
+  position: relative;
+}
+
+.list-item-4 {
+  /* Box Model (Sobrescreve a borda inferior) */
+  border-width: 1px 0px 1px 0px;
+}
+
+/*
+ * =================================================
+ * === VALUES SECTION ===
+ * =================================================
+ */
+
+.built-for-clarity {
+  /* Tipografia */
+  color: var(--text-headline, #000000);
+  text-align: center;
+  font-family: var(--header-header-1-font-family,
+      "SourceSerifPro-Regular",
+      sans-serif);
+  font-size: var(--header-header-1-font-size, 80px);
+  line-height: var(--header-header-1-line-height, 100%);
+  letter-spacing: var(--header-header-1-letter-spacing, -0.04em);
+  font-weight: var(--header-header-1-font-weight, 400);
+  align-self: stretch;
+
+  /* Posição */
+  position: relative;
+}
+
+.clarity-drives-action {
+  /* Tipografia */
+  color: var(--text-paragraph-1, #000000);
+  text-align: left;
+  font-family: "RadioCanadaBig-Medium", sans-serif;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: -0.02em;
+  font-weight: 500;
+  align-self: stretch;
+
+  /* Posição */
+  position: relative;
+}
+
+.container-1,
+.container-2,
+.container-3 {
+  /* Display / Layout */
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 24px;
+  flex: 1;
+
+  /* Box Model */
+  min-height: 246px;
+  border-radius: 16px;
+  padding: 40px;
+
+  /* Posição */
+  position: relative;
+
+  /* Cores / Background */
+  background: var(--background-background-1, #ffffff);
+}
+
+.content2 {
+  /* Display / Layout */
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 8px;
+  align-self: stretch;
+
+  /* Box Model */
+  flex-shrink: 0;
+
+  /* Posição */
+  position: relative;
+}
+
+.designed-for-action {
+  /* Tipografia */
+  color: var(--text-headline, #000000);
+  text-align: center;
+  font-family: var(--header-header-2-font-family,
+      "RadioCanadaBig-Regular",
+      sans-serif);
+  font-size: var(--header-header-2-font-size, 80px);
+  line-height: var(--header-header-2-line-height, 100%);
+  letter-spacing: var(--header-header-2-letter-spacing, -0.05em);
+  font-weight: var(--header-header-2-font-weight, 400);
+  align-self: stretch;
+
+  /* Posição */
+  position: relative;
+  margin: -8px 0 0 0;
+}
+
+.header3 {
+  /* Display / Layout */
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: flex-start;
+
+  /* Box Model */
+  flex-shrink: 0;
+  width: 1240px;
+  max-width: 1500px;
+
+  /* Posição */
+  position: relative;
+}
+
+.icon,
+.icon2,
+.icon3 {
+  /* Box Model */
+  flex-shrink: 0;
+  width: 42px;
+  height: 42px;
+  overflow: visible;
+
+  /* Posição */
+  position: relative;
+}
+
+.value-modules {
+  /* Display / Layout */
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  gap: 16px;
+
+  /* Box Model */
+  flex-shrink: 0;
+  width: 1240px;
+  max-width: 1500px;
+
+  /* Posição */
+  position: relative;
+}
+
+.values-section {
+  /* Display / Layout */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 40px;
+
+  /* Box Model */
+  flex-shrink: 0;
+  width: 100vw;
+  border-width: 1px;
+  padding: 120px 20px 120px 20px;
+  box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+
+  /* Posição */
+  position: relative;
+
+  /* Nota: A imagem de background original não está presente, mas as propriedades de layout são mantidas. */
+  /* background: url("img/values-section0.png") center; */
+  /* background-size: cover; */
+  /* background-repeat: no-repeat; */
+}
+
+.we-believe-better-decisions-start-with-better-data-measured-visible-and-trusted {
+  /* Tipografia */
+  color: var(--text-paragraph-1, #000000);
+  text-align: left;
+  font-family: "SourceSerifPro-Regular", sans-serif;
+  font-size: 20px;
+  line-height: 120%;
+  letter-spacing: -0.04em;
+  font-weight: 400;
+  align-self: stretch;
+
+  /* Posição */
+  position: relative;
+}
+
+/*
+ * =================================================
+ * === CASE STUDY SECTION ===
+ * =================================================
+ */
+
+.button-secondary {
+  /* Display / Layout */
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  /* Box Model */
+  flex-shrink: 0;
+  padding: 12px;
+
+  /* Posição */
+  position: relative;
+
+  /* Cores / Background */
+  background: var(--background-background-5, #000000);
+}
+
+.case-study-module {
+  /* Display / Layout */
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 40px;
+
+  /* Box Model */
+  flex-shrink: 0;
+  width: 100%;
+  max-width: 980px;
+  border-radius: 16px;
+  padding: 20px;
+
+  /* Posição */
+  position: relative;
+
+  /* Cores / Background */
+  background: var(--background-background-2, #f6f8fb);
+}
+
+.case-study-section {
+  /* Display / Layout */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0px;
+  align-self: stretch;
+
+  /* Box Model */
+  flex-shrink: 0;
+  padding: 120px 20px 120px 20px;
+
+  /* Posição */
+  position: relative;
+}
+
+.content3 {
+  /* Display / Layout */
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 32px;
+
+  /* Box Model */
+  flex-shrink: 0;
+  width: 403px;
+
+  /* Posição */
+  position: relative;
+}
+
+.image2 {
+  /* Box Model */
+  flex-shrink: 0;
+  width: 498px;
+  height: 280px;
+  border-radius: 8px;
+  overflow: hidden;
+  object-fit: cover;
+  aspect-ratio: 498/280;
+
+  /* Posição */
+  position: relative;
+}
+
+.paragraph {
+  /* Display / Layout */
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 16px;
+  align-self: stretch;
+
+  /* Box Model */
+  flex-shrink: 0;
+
+  /* Posição */
+  position: relative;
+}
+
+.watch-case-study {
+  /* Tipografia */
+  color: var(--text-button-text, #ffffff);
+  text-align: left;
+  font-family: var(--button-text-font-family, "GeistMono-Medium", sans-serif);
+  font-size: var(--button-text-font-size, 14px);
+  line-height: var(--button-text-line-height, 100%);
+  font-weight: var(--button-text-font-weight, 500);
+
+  /* Posição */
+  position: relative;
+}
+
+.why-acme-inc-chose-aetherfield {
+  /* Tipografia */
+  color: var(--text-paragraph-1, #000000);
+  text-align: left;
+  font-family: var(--paragraph-paragraph-1-medium-font-family,
+      "RadioCanadaBig-Medium",
+      sans-serif);
+  font-size: var(--paragraph-paragraph-1-medium-font-size, 20px);
+  line-height: var(--paragraph-paragraph-1-medium-line-height, 100%);
+  letter-spacing: var(--paragraph-paragraph-1-medium-letter-spacing, -0.02em);
+  font-weight: var(--paragraph-paragraph-1-medium-font-weight, 500);
+  align-self: stretch;
+
+  /* Posição */
+  position: relative;
+}
+
+.with-fragmented-data-and-growing-reporting-pressure-acme-turned-to-aetherfield-to-streamline-their-esg-workflows-the-result-faster-decisions-fewer-spreadsheets-and-34-more-coverage {
+  /* Tipografia */
+  color: var(--text-paragraph-1, #000000);
+  text-align: left;
+  font-family: var(--paragraph-paragraph-2-font-family,
+      "SourceSerifPro-Regular",
+      sans-serif);
+  font-size: var(--paragraph-paragraph-2-font-size, 20px);
+  line-height: var(--paragraph-paragraph-2-line-height, 120%);
+  letter-spacing: var(--paragraph-paragraph-2-letter-spacing, -0.04em);
+  font-weight: var(--paragraph-paragraph-2-font-weight, 400);
+  align-self: stretch;
+
+  /* Posição */
+  position: relative;
+}
+
+/*
+ * =================================================
+ * === BLOG SECTION ===
+ * =================================================
+ */
+
+._4-min,
+.div,
+.tooling {
+  /* Tipografia */
+  color: var(--text-paragraph-2, #6c6c6c);
+  text-align: left;
+  font-family: var(--caption-font-family, "GeistMono-Regular", sans-serif);
+  font-size: var(--caption-font-size, 14px);
+  line-height: var(--caption-line-height, 100%);
+  font-weight: var(--caption-font-weight, 400);
+
+  /* Posição */
+  position: relative;
+}
+
+.article-body {
+  /* Display / Layout */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 24px;
+
+  /* Box Model */
+  flex-shrink: 0;
+  width: 100%;
+  max-width: 620px;
+
+  /* Posição */
+  position: relative;
+}
+
+.blog-section {
+  /* Display / Layout */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 40px;
+  align-self: stretch;
+
+  /* Box Model */
+  flex-shrink: 0;
+  padding: 0px 20px 0px 20px;
+
+  /* Posição */
+  position: relative;
+}
+
+.content4 {
+  /* Display / Layout */
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: space-between;
+
+  /* Box Model */
+  flex-shrink: 0;
+  width: 620px;
+  padding: 24px 0px 24px 0px;
+
+  /* Posição */
+  position: relative;
+}
+
+.details {
+  /* Display / Layout */
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 8px;
+
+  /* Box Model */
+  flex-shrink: 0;
+
+  /* Posição */
+  position: relative;
+}
+
+.from-the-journal {
+  /* Tipografia */
+  color: var(--text-paragraph-1, #000000);
+  text-align: center;
+  font-family: var(--header-header-4-font-family,
+      "RadioCanadaBig-Medium",
+      sans-serif);
+  font-size: var(--header-header-4-font-size, 40px);
+  line-height: var(--header-header-4-line-height, 100%);
+  letter-spacing: var(--header-header-4-letter-spacing, -0.03em);
+  font-weight: var(--header-header-4-font-weight, 500);
+
+  /* Box Model */
+  width: 100%;
+  max-width: 612px;
+
+  /* Posição */
+  position: relative;
+}
+
+.how-to-build-a-climate-ready-data-stack {
+  /* Tipografia */
+  color: var(--text-paragraph-1, #000000);
+  text-align: left;
+  font-family: var(--paragraph-paragraph-1-medium-font-family,
+      "RadioCanadaBig-Medium",
+      sans-serif);
+  font-size: var(--paragraph-paragraph-1-medium-font-size, 20px);
+  line-height: var(--paragraph-paragraph-1-medium-line-height, 100%);
+  letter-spacing: var(--paragraph-paragraph-1-medium-letter-spacing, -0.02em);
+  font-weight: var(--paragraph-paragraph-1-medium-font-weight, 500);
+  align-self: stretch;
+
+  /* Posição */
+  position: relative;
+}
+
+.image3 {
+  /* Box Model */
+  flex-shrink: 0;
+  width: 165px;
+  height: 100px;
+  object-fit: cover;
+  aspect-ratio: 165/100;
+
+  /* Posição */
+  position: relative;
+}
+
+.journal-item-1,
+.journal-item-2,
+.journal-item-3 {
+  /* Display / Layout */
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 16px;
+
+  /* Box Model */
+  flex-shrink: 0;
+  width: 620px;
+  border-style: solid;
+  border-color: var(--divider, #dbe0ec);
+  border-width: 1px 0px 1px 0px;
+  /* Item 1 */
+
+  /* Posição */
+  position: relative;
+}
+
+.journal-item-2,
+.journal-item-3 {
+  /* Box Model (Sobrescreve a borda superior) */
+  border-width: 0px 0px 1px 0px;
+}
+
+.journal-list {
+  /* Display / Layout */
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 0px;
+
+  /* Box Model */
+  flex-shrink: 0;
+
+  /* Posição */
+  position: relative;
+}
+
+.role-details {
+  /* Display / Layout */
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 8px;
+
+  /* Box Model */
+  flex-shrink: 0;
+  width: 439px;
+
+  /* Posição */
+  position: relative;
+}
+
+.sticker-container {
+  /* Display / Layout */
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 0px;
+
+  /* Box Model */
+  flex-shrink: 0;
+  width: 400px;
+  height: 154px;
+  overflow: visible;
+
+  /* Posição / Transformação */
+  position: absolute;
+  left: -287px;
+  top: -39.54px;
+  transform: translate(0px, -69.46px);
+}
+
+/*
+ * =================================================
+ * === TESTIMONIAL SECTION ===
+ * =================================================
+ */
+
+.content5 {
+  /* Display / Layout */
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 16px;
+  flex: 1;
+
+  /* Box Model */
+  max-width: 1500px;
+
+  /* Posição */
+  position: relative;
+}
+
+.elliot-williams {
+  /* Tipografia */
+  color: var(--text-paragraph-1, #000000);
+  text-align: left;
+  font-family: "RadioCanadaBig-Medium", sans-serif;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: -0.02em;
+  font-weight: 500;
+  align-self: stretch;
+
+  /* Posição */
+  position: relative;
+}
+
+.head-of-sustainability-flux-materials {
+  /* Tipografia */
+  color: var(--text-paragraph-2, #6c6c6c);
+  text-align: left;
+  font-family: var(--paragraph-paragraph-2-font-family,
+      "SourceSerifPro-Regular",
+      sans-serif);
+  font-size: var(--paragraph-paragraph-2-font-size, 20px);
+  line-height: var(--paragraph-paragraph-2-line-height, 120%);
+  letter-spacing: var(--paragraph-paragraph-2-letter-spacing, -0.04em);
+  font-weight: var(--paragraph-paragraph-2-font-weight, 400);
+  align-self: stretch;
+
+  /* Posição */
+  position: relative;
+}
+
+.image4 {
+  /* Box Model */
+  flex: 1;
+  height: 700px;
+  overflow: hidden;
+  object-fit: cover;
+  aspect-ratio: 612/700;
+
+  /* Posição */
+  position: relative;
+}
+
+.name-role {
+  /* Display / Layout */
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 8px;
+  align-self: stretch;
+
+  /* Box Model */
+  flex-shrink: 0;
+
+  /* Posição */
+  position: relative;
+}
+
+.quote {
+  /* Display / Layout */
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 56px;
+  flex: 1;
+
+  /* Box Model */
+  padding: 0px 105px 0px 105px;
+
+  /* Posição */
+  position: relative;
+}
+
+.quotation {
+  /* Box Model */
+  flex-shrink: 0;
+  width: 24px;
+  height: 20px;
+  overflow: visible;
+  aspect-ratio: 24/20;
+
+  /* Posição */
+  position: relative;
+}
+
+.testimonial-section {
+  /* Display / Layout */
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 16px;
+  align-self: stretch;
+
+  /* Box Model */
+  flex-shrink: 0;
+  padding: 120px 20px 120px 20px;
+
+  /* Posição */
+  position: relative;
+}
+
+.we-finally-moved-past-spreadsheets-and-guesswork-now-we-have-real-data-to-guide-real-decisions {
+  /* Tipografia */
+  color: var(--text-paragraph-1, #000000);
+  text-align: left;
+  font-family: var(--header-header-4-font-family,
+      "RadioCanadaBig-Medium",
+      sans-serif);
+  font-size: var(--header-header-4-font-size, 40px);
+  line-height: var(--header-header-4-line-height, 100%);
+  letter-spacing: var(--header-header-4-letter-spacing, -0.03em);
+  font-weight: var(--header-header-4-font-weight, 500);
+  align-self: stretch;
+
+  /* Posição */
+  position: relative;
+}
+
+/*
+ * =================================================
+ * === CTA SECTION ===
+ * =================================================
+ */
+
+.call-to-action {
+  /* Display / Layout */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 32px;
+  align-self: stretch;
+
+  /* Box Model */
+  flex-shrink: 0;
+  padding: 120px 20px 120px 20px;
+
+  /* Posição */
+  position: relative;
+
+  /* Cores / Background */
+  background: var(--background-background-2, #f6f8fb);
+}
+
+.ready-to-operationalize-your-sustainability-goals {
+  /* Tipografia */
+  color: var(--text-headline, #000000);
+  text-align: center;
+  font-family: var(--header-header-4-font-family,
+      "RadioCanadaBig-Medium",
+      sans-serif);
+  font-size: var(--header-header-4-font-size, 40px);
+  line-height: var(--header-header-4-line-height, 100%);
+  letter-spacing: var(--header-header-4-letter-spacing, -0.03em);
+  font-weight: var(--header-header-4-font-weight, 500);
+
+  /* Box Model */
+  width: 100%;
+  max-width: 1500px;
+
+  /* Posição */
+  position: relative;
+}
+
+/*
+ * =================================================
+ * === FOOTER ===
+ * =================================================
+ */
+
+._2025-all-rights-reserved {
+  /* Tipografia */
+  color: var(--text-paragraph-3, #66640f);
+  text-align: right;
+  font-family: var(--paragraph-paragraph-2-font-family,
+      "SourceSerifPro-Regular",
+      sans-serif);
+  font-size: var(--paragraph-paragraph-2-font-size, 20px);
+  line-height: var(--paragraph-paragraph-2-line-height, 120%);
+  letter-spacing: var(--paragraph-paragraph-2-letter-spacing, -0.04em);
+  font-weight: var(--paragraph-paragraph-2-font-weight, 400);
+
+  /* Posição */
+  position: relative;
+}
+
+.about,
+.careers,
+.get-started,
+.journal,
+.product {
+  /* Tipografia */
+  color: var(--text-paragraph-3, #66640f);
+  text-align: left;
+  font-family: var(--paragraph-paragraph-1-medium-font-family,
+      "RadioCanadaBig-Medium",
+      sans-serif);
+  font-size: var(--paragraph-paragraph-1-medium-font-size, 20px);
+  line-height: var(--paragraph-paragraph-1-medium-line-height, 100%);
+  letter-spacing: var(--paragraph-paragraph-1-medium-letter-spacing, -0.02em);
+  font-weight: var(--paragraph-paragraph-1-medium-font-weight, 500);
+
+  /* Posição */
+  position: relative;
+}
+
+.footer {
+  /* Display / Layout */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 20px;
+  align-self: stretch;
+
+  /* Box Model */
+  flex-shrink: 0;
+  padding: 20px;
+
+  /* Posição */
+  position: relative;
+
+  /* Cores / Background */
+  background: var(--background-background-4, #fff546);
+}
+
+.footer-header {
+  /* Display / Layout */
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  align-self: stretch;
+
+  /* Box Model */
+  flex-shrink: 0;
+
+  /* Posição */
+  position: relative;
+}
+
+.footer-image {
+  /* Box Model */
+  align-self: stretch;
+  flex-shrink: 0;
+  height: 280px;
+  object-fit: cover;
+
+  /* Posição */
+  position: relative;
+
+  /* Visual */
+  opacity: 0.9;
+  mix-blend-mode: multiply;
+}
+
+.footer-links {
+  /* Display / Layout */
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 20px;
+
+  /* Box Model */
+  flex-shrink: 0;
+
+  /* Posição */
+  position: relative;
+}
+
+.logo-container {
+  /* Display / Layout */
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 0px;
+  align-self: stretch;
+
+  /* Box Model */
+  flex-shrink: 0;
+  height: auto;
+  overflow: visible;
+
+  /* Posição */
+  position: relative;
+}

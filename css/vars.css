@@ -1,0 +1,34 @@
+/* Figma Styles of your File */
+:root {
+  /* Colors */
+  --background-background-1: #ffffff;
+  --background-background-2: #f6f8fb;
+  --background-background-3: linear-gradient(180deg, rgba(168, 211, 255, 1) 0%, rgba(255, 244, 223, 1) 100%);
+  --background-background-4: #fff546;
+  --background-background-5: #000000;
+  
+  --text-headline: #000000;
+  --text-button-text: #ffffff;
+  --text-paragraph-1: #000000;
+  --text-paragraph-2: #6c6c6c;
+  --text-paragraph-3: #66640f;
+  
+  --divider: #dbe0ec;
+
+  /* Fonts */
+  --header-header-1-font-family: "SourceSerifPro-Regular", sans-serif;
+  --header-header-2-font-family: "RadioCanadaBig-Regular", sans-serif;
+  --header-header-4-font-family: "RadioCanadaBig-Medium", sans-serif;
+  --paragraph-paragraph-1-medium-font-family: "RadioCanadaBig-Medium", sans-serif;
+  --paragraph-paragraph-2-font-family: "SourceSerifPro-Regular", sans-serif;
+  --button-text-font-family: "GeistMono-Medium", sans-serif;
+  --caption-font-family: "GeistMono-Regular", sans-serif;
+  --nav-link-font-family: "RadioCanadaBig-Medium", sans-serif;
+
+  /* Font Sizes/Line Heights (Apenas um exemplo para cada tipo de variável) */
+  --header-header-1-font-size: 80px;
+  --paragraph-paragraph-2-line-height: 120%;
+  
+  /* Effects (Nenhum efeito complexo, apenas sombras/bordas que não são variáveis aqui) */
+}
+/* Figma Color Variables of your File */

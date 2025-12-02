@@ -1,0 +1,378 @@
+/* components.css - Organizado */
+
+/* ================================================= */
+/* --- BOTÕES E ELEMENTOS DE INTERAÇÃO (INTERACTION) --- */
+/* ================================================= */
+
+._2025-all-rights-reserved {
+  /* Tipografia */
+  color: var(--text-paragraph-3, #66640f);
+  text-align: right;
+  font-family: var(--paragraph-paragraph-2-font-family,
+      "SourceSerifPro-Regular",
+      sans-serif);
+  font-size: var(--paragraph-paragraph-2-font-size, 20px);
+  line-height: var(--paragraph-paragraph-2-line-height, 120%);
+  letter-spacing: var(--paragraph-paragraph-2-letter-spacing, -0.04em);
+  font-weight: var(--paragraph-paragraph-2-font-weight, 400);
+
+  /* Posição */
+  position: relative;
+}
+
+.arrow {
+  /* Display / Layout */
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+  align-self: stretch;
+
+  /* Box Model */
+  flex-shrink: 0;
+  width: 14px;
+  height: auto;
+  overflow: visible;
+
+  /* Posição */
+  position: relative;
+}
+
+.bullet {
+  /* Cores / Background */
+  background: var(--text-button-text, #ffffff);
+
+  /* Box Model */
+  flex-shrink: 0;
+  width: 4px;
+  height: 4px;
+  aspect-ratio: 1;
+
+  /* Posição */
+  position: relative;
+}
+
+.button-primary {
+  /* Display / Layout */
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  /* Box Model */
+  flex-shrink: 0;
+  border-radius: 30px;
+  padding: 16px;
+
+  /* Cores / Background */
+  background: var(--background-background-5, #000000);
+
+  /* Posição */
+  position: relative;
+
+  /* Interação */
+  cursor: pointer;
+}
+
+.button-row {
+  /* Display / Layout */
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 30px;
+  /* Corrigido para minúsculo */
+
+  /* Box Model */
+  flex-shrink: 0;
+  width: 100%;
+  max-width: 500px;
+
+  /* Posição */
+  position: relative;
+}
+
+.request-a-demo {
+  /* Box Model */
+  width: fit-content;
+
+  /* Posição */
+  position: relative;
+}
+
+.request-a-demo,
+.request-a-demo2 {
+  /* Tipografia */
+  color: var(--text-button-text, #ffffff);
+  text-align: left;
+  font-family: var(--button-text-font-family, "GeistMono-Medium", sans-serif);
+  font-size: var(--button-text-font-size, 14px);
+  line-height: var(--button-text-line-height, 100%);
+  font-weight: var(--button-text-font-weight, 500);
+
+  /* Posição */
+  position: relative;
+}
+
+.text {
+  /* Tipografia */
+  color: var(--text-paragraph-1, #000000);
+  text-align: left;
+  font-family: var(--nav-link-font-family, "RadioCanadaBig-Medium", sans-serif);
+  font-size: var(--nav-link-font-size, 16px);
+  line-height: var(--nav-link-line-height, 120%);
+  font-weight: var(--nav-link-font-weight, 500);
+
+  /* Posição */
+  position: relative;
+}
+
+.text-link {
+  /* Display / Layout */
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+
+  /* Box Model */
+  flex-shrink: 0;
+
+  /* Posição */
+  position: relative;
+}
+
+
+/* ================================================= */
+/* --- NAVEGAÇÃO (NAVIGATION) --- */
+/* ================================================= */
+
+.link-effect-9 a {
+  /* Tipografia */
+  color: black;
+
+  /* Box Model */
+  padding: 10px 0;
+  margin: 0 20px;
+
+  /* Posição */
+  position: relative;
+
+  /* Transição */
+  -webkit-transition: 0.3s ease-out 0.1s;
+  -moz-transition: 0.3s ease-out 0.1s;
+  transition: 0.3s ease-out 0.1s;
+}
+
+/* Estilo do pseudo-elemento ::after que será o sublinhado */
+.link-effect-9 a::after {
+  /* Box Model */
+  height: 2px;
+  width: 100%;
+  content: "";
+
+  /* Cores / Background */
+  background: black;
+
+  /* Posição */
+  position: absolute;
+  left: 0px;
+  bottom: 0;
+
+  /* Transformação (Início: invisível) */
+  -webkit-transform: scaleX(0);
+  -moz-transform: scaleX(0);
+  -ms-transform: scaleX(0);
+  transform: scaleX(0);
+
+  /* Transição */
+  -webkit-transition: 0.3s;
+  -moz-transition: 0.3s;
+  transition: 0.3s;
+}
+
+/* Efeito ao passar o mouse (Hover) */
+.link-effect-9 a:hover::after {
+  /* Transformação (Fim: expande) */
+  -webkit-transform: scaleX(1);
+  -moz-transform: scaleX(1);
+  -ms-transform: scaleX(1);
+  transform: scaleX(1);
+}
+
+.logo {
+  /* Box Model */
+  align-self: stretch;
+  flex-shrink: 0;
+  width: 122px;
+  height: auto;
+  overflow: visible;
+  aspect-ratio: 122/20;
+
+  /* Posição */
+  position: relative;
+}
+
+.logo-container {
+  /* Display / Layout */
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 0px;
+  align-self: stretch;
+
+  /* Box Model */
+  flex-shrink: 0;
+  height: auto;
+  overflow: visible;
+
+  /* Posição */
+  position: relative;
+}
+
+.nav-items {
+  /* Display / Layout */
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 20px;
+
+  /* Box Model */
+  flex-shrink: 0;
+
+  /* Posição */
+  position: relative;
+}
+
+.navigation {
+  /* Display / Layout */
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: space-between;
+
+  /* Box Model */
+  flex-shrink: 0;
+  height: 60px;
+  padding: 20px;
+
+  /* Posição */
+  position: fixed;
+  right: 0px;
+  left: 0px;
+  top: 0px;
+
+  /* Cores / Visual */
+  background: rgba(255, 255, 255, 0);
+  backdrop-filter: blur(32px);
+}
+
+.about2,
+.careers2,
+.journal2,
+.product2 {
+  /* Tipografia */
+  color: var(--text-paragraph-1, #000000);
+  text-align: left;
+  font-family: var(--nav-link-font-family, "RadioCanadaBig-Medium", sans-serif);
+  font-size: var(--nav-link-font-size, 16px);
+  line-height: var(--nav-link-line-height, 120%);
+  font-weight: var(--nav-link-font-weight, 500);
+
+  /* Posição */
+  position: relative;
+}
+
+
+/* ================================================= */
+/* --- RODAPÉ (FOOTER) --- */
+/* ================================================= */
+
+.about,
+.careers,
+.get-started,
+.journal,
+.product {
+  /* Tipografia */
+  color: var(--text-paragraph-3, #66640f);
+  text-align: left;
+  font-family: var(--paragraph-paragraph-1-medium-font-family,
+      "RadioCanadaBig-Medium",
+      sans-serif);
+  font-size: var(--paragraph-paragraph-1-medium-font-size, 20px);
+  line-height: var(--paragraph-paragraph-1-medium-line-height, 100%);
+  letter-spacing: var(--paragraph-paragraph-1-medium-letter-spacing, -0.02em);
+  font-weight: var(--paragraph-paragraph-1-medium-font-weight, 500);
+
+  /* Posição */
+  position: relative;
+}
+
+.footer {
+  /* Display / Layout */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 20px;
+  align-self: stretch;
+
+  /* Box Model */
+  flex-shrink: 0;
+  padding: 20px;
+
+  /* Cores / Background */
+  background: var(--background-background-4, #fff546);
+
+  /* Posição */
+  position: relative;
+}
+
+.footer-header {
+  /* Display / Layout */
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  align-self: stretch;
+
+  /* Box Model */
+  flex-shrink: 0;
+
+  /* Posição */
+  position: relative;
+}
+
+.footer-image {
+  /* Box Model */
+  align-self: stretch;
+  flex-shrink: 0;
+  height: 280px;
+  object-fit: cover;
+
+  /* Posição */
+  position: relative;
+
+  /* Visual */
+  opacity: 0.9;
+  mix-blend-mode: multiply;
+}
+
+.footer-links {
+  /* Display / Layout */
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 20px;
+
+  /* Box Model */
+  flex-shrink: 0;
+
+  /* Posição */
+  position: relative;
+}

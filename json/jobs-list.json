@@ -1,0 +1,22 @@
+{
+    "job_listings": [
+        {
+            "role": "Cientista de Dados",
+            "type": "Tempo integral",
+            "location": "Denver, CO",
+            "meta_data": "Tempo integral · Denver, CO",
+            "description": "Ajude a construir a camada de inteligência para a ação climática. Você transformará dados complexos de sustentabilidade em insights claros e acionáveis para equipes corporativas.",
+            "button_text": "Ver vaga"
+        }
+    ],
+    "open_application": [
+        {
+            "role": "Candidatura aberta",
+            "type": "Tempo integral",
+            "location": "Denver, CO",
+            "meta_data": "Tempo integral · Denver, CO",
+            "description": "Não vê a sua vaga disponível? Candidate-se para uma candidatura aberta!",
+            "button_text": "Candidate-se agora"
+        }
+    ]
+}

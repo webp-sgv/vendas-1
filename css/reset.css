@@ -1,0 +1,40 @@
+/* reset.css - Organizado */
+
+/* 1. Reset Global e Elementos de Interação/Texto */
+a,
+button,
+h1,
+h2,
+h3,
+h4,
+h5,
+input,
+select,
+* {
+    /* Box Model */
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    
+    /* Visual */
+    background: none;
+    border: none;
+    text-decoration: none;
+
+    /* Estilos de fonte globais/anti-aliasing */
+    -webkit-font-smoothing: antialiased;
+}
+
+---
+
+/* 2. Reset de Listas */
+menu,
+ol,
+ul {
+    /* Listas */
+    list-style-type: none;
+    
+    /* Box Model */
+    margin: 0;
+    padding: 0;
+}

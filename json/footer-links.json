@@ -1,0 +1,32 @@
+[
+    {
+        "status": 1,
+        "class": "product",
+        "text": "Inicio",
+        "url": "/"
+    },
+    {
+        "status": 0,
+        "class": "journal",
+        "text": "Artigos",
+        "url": "/journal.html"
+    },
+    {
+        "status": 1,
+        "class": "about",
+        "text": "Sobre",
+        "url": "/about.html"
+    },
+    {
+        "status": 1,
+        "class": "careers",
+        "text": "Carreiras",
+        "url": "/careers.html"
+    },
+    {
+        "status": 1,
+        "class": "get-started",
+        "text": "Começar",
+        "ur": "/start.html"
+    }
+]
